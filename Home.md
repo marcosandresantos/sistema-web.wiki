@@ -1,0 +1,4 @@
+PROTOTIPO DO SISTEMA 
+O protótipo do sistema é um produto da fase de testes ou projeto onde mostrar de forma clara como o sistema irá funcionar. 
+ De acordo com o site Wikipédia Na Engenharia de Software, protótipo é um sistema/modelo (um website ou outro software) sem funcionalidades inteligentes (acesso à banco de dados, por exemplo), podendo conter apenas funcionalidades gráficas. Utilizado para fins de ilustração e melhor entendimento, geralmente em reuniões entre a equipe de Análise de Sistemas e o contratante. 
+A seguir será demostrado através de protótipo como o sistema irá comportar depois de pronto, as ferramentas utilizadas para realização foi o CorelDRAW X8 No presente sistema serão apresentadas todas as funcionalidades de forma clara para que o leitor entenda como o sistema funciona. 
